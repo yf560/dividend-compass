@@ -8,6 +8,8 @@ yf560 계정에 팀 결과물을 포크해 공개했습니다. 이 브랜치의 
 
 ## 데모 실행
 
+[팀 공개 데모 열기](https://jyleo2k2.github.io/dividend-compass/)
+
 이 저장소에서 **Code → Download ZIP**을 선택하고 압축을 푼 뒤 브라우저로 [index.html](index.html)을 엽니다. 모바일 화면 폭에서 두 서비스의 전환과 알림 시간 선택을 확인할 수 있습니다.
 
 - [배당나침반과 쓱브리프 통합 과정](https://github.com/yf560/dividend-compass/commit/04bbc15)
