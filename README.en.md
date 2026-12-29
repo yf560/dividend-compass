@@ -2,11 +2,11 @@
 
 # Dividend Compass · Briefing alerts
 
+![Sample portfolio, Dividend Compass and annual target slider](docs/showcase/flow-en.png)
+
 **How much dividend income would you like to receive this year?**
 
 Start with a snapshot of your holdings and estimated dividends. Then switch to Dividend Compass to choose an annual range. Two handles let you explore a goal before settling on an exact figure.
-
-![Sample portfolio, Dividend Compass and annual target slider](docs/showcase/flow-en.png)
 
 *iM Securities team prototype with fictional account data. [Open the team demo](https://jyleo2k2.github.io/dividend-compass/)*
 
