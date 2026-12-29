@@ -1,10 +1,10 @@
 [한국어](README.md) · **English**
 
-# Dividend Compass · Briefing alerts
+# Dividend Compass & Briefing · Dividend goals and market briefings
+
+**How much more dividend income would I need to pay for a trip?**
 
 ![Sample portfolio, Dividend Compass and annual target slider](docs/showcase/flow-en.png)
-
-**“If I want this year’s dividends to pay for a trip, how far am I from my goal?”**
 
 Dividend Compass shows estimated income from current holdings. Set a target range to match a travel budget, such as KRW 1 million to 1.5 million. In Briefing, choose a time to catch up on market news, such as the morning commute.
 
