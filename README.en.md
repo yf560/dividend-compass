@@ -4,9 +4,9 @@
 
 ![Sample portfolio, Dividend Compass and annual target slider](docs/showcase/flow-en.png)
 
-**How much dividend income would you like to receive this year?**
+**“If I want this year’s dividends to pay for a trip, how far am I from my goal?”**
 
-Start with a snapshot of your holdings and estimated dividends. Then switch to Dividend Compass to choose an annual range. Two handles let you explore a goal before settling on an exact figure.
+Dividend Compass shows estimated income from current holdings. Set a target range to match a travel budget, such as KRW 1 million to 1.5 million. In Briefing, choose a time to catch up on market news, such as the morning commute.
 
 *iM Securities team prototype with fictional account data. [Open the team demo](https://jyleo2k2.github.io/dividend-compass/)*
 
